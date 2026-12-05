@@ -1,0 +1,13 @@
+Build a make.fun competition entry for the "Cutest Cat Photo Contest"
+(u-mfnakmal-cutest-cat-photo-contest-a8f65d39): a program that writes ONE
+picture of my own cat — a photo, drawing or illustration — to
+/output/entry.png (PNG, at most 1024x1024, at most 1 MiB). The judge is an
+AI image model comparing pictures pairwise: cuteness of the cat first, then
+charm of the moment, picture quality, originality, and warmth.
+
+Draw the cat with code (original illustration, anime/cartoon style, polished
+and pretty): a ginger tabby kitten in a sunbeam, in a woven basket, with a
+yarn ball and a butterfly. Three versions (v1→v2→v3), each a real
+improvement pass, self-tested by viewing the image and compared; submit the
+best. Deterministic output (two runs byte-identical). No external
+dependencies — Node standard library only.
